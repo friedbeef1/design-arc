@@ -6,6 +6,17 @@ Product feedback is often vague, redesign discussions become subjective, and tea
 Move from uncertain product feedback to a complete design direction grounded in credible sources.
 Design Arc audits the real journey, checks decisions against current first-party platform guidance and inspected real-product journeys, recommends the strongest path, and designs every important state before implementation begins.
 
+## Featured use case in Tough Talks
+
+Learners had trouble telling the café owner’s words from the line they needed to record. We gave Codex and Google Stitch the same brief and compared eight screen states with Design Arc. We also checked patterns in Duolingo, Speechify and Quizlet through Mobbin.
+
+We preferred Codex on six screens. The other two called for different decisions.
+
+| Decision | What changed for the learner |
+| --- | --- |
+| **Combine the best of both** when each design solves a different problem. | **Recording.** We kept Codex’s blue reply card so learners could spot their line. We borrowed Stitch’s layout to put the line first, group the microphone and timer below it and keep background details collapsed. |
+| **Adopt the better solution** when one design solves the whole problem. | **Leaving practice.** Stitch won outright. Its confirmation prompt kept both recordings visible, so learners could see what they would lose before choosing “Discard and leave”. |
+
 ## Download & try on GitHub
 
 [Start with the installation guide](docs/getting-started.md). This [GitHub repository](https://github.com/friedbeef1/design-arc) is Design Arc's primary home for installation, source, updates, and feedback.
